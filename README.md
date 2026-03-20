@@ -1,3 +1,6 @@
+## Integrated Design Project
+Our task was to design an autonomous robot that followed lines on a table, picked up reels from unknown locations, and deposited them to knnown locations based on the resistance of the reels.
+
 ## File and folder structure
 ### robot/
 Contains the code to be flashed to the robot, including testing scripts and the main controller code
