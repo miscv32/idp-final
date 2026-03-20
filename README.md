@@ -1,5 +1,5 @@
 ## Integrated Design Project
-Our task was to design an autonomous robot that followed lines on a table, picked up reels from unknown locations, and deposited them to knnown locations based on the resistance of the reels.
+Our task was to design an autonomous robot that followed lines on a table, picked up reels from unknown locations, and deposited them to known locations based on the resistance of the reels.
 
 ## File and folder structure
 ### robot/
